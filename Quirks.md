@@ -1,0 +1,1 @@
+* The push notification doesn't work reliably when it's started from Visual Studio, regardless of build configurations. The most reliable way to is to deploy it to device and start it manually.
